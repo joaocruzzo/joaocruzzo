@@ -10,7 +10,7 @@
   <!-- <a href="#"><img src="./public/WebsiteBt.svg" width="110"/></a> -->
 </p>
 
-<img src="./public/cat-gif.gif" align="right" width="180" />
+<!-- <img src="./public/cat-gif.gif" align="right" width="180" /> -->
 
 <p align="justify">
   Computer Science student from Brazil, focused on frontend development and modern web technologies. I enjoy turning ideas and designs into intuitive digital experiences by building responsive layouts, interactive components and user-centered interfaces, with attention to performance, accessibility and code quality.
